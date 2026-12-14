@@ -1,0 +1,3 @@
+month,n,minimum,maximum,threshold_max,native_repeats,changed_leaf_rows_sum,maximum_raw_delta,monthly_mean_abs_shap
+2025-05,15175,4.0,20.5,2.8000000000000003,20,0,0.0,0.36377926763678253
+2025-06,14930,11.8,23.0,2.8000000000000003,20,0,0.0,0.36619390647837513
